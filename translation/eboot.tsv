@@ -1,0 +1,938 @@
+ニュース番組	News
+葉留佳の母	Haruka's Mom
+葉留佳の父	Haruka's Dad
+ソフト部員	Softballer
+謎の生命体	Mystery Being
+他４	Other 4
+タイトルへ戻りますか？	Return to the title screen?
+$L1システムデータをセーブ中です。\n\n$S020セーブ中は、記録メディアを抜いたり、本体の電源を切らないで下さい。	$L1Saving system data.\n\n$S020Do not remove the storage media or turn off the system while saving.
+システムデータ	System Data
+$L1クリア情報（システムデータ）をセーブ中です。\n\n$S020セーブ中は、記録メディアを抜いたり、本体の電源を切らないで下さい。	$L1Saving clear data (system data).\n\n$S020Do not remove the storage media or turn off the system while saving.
+クリア情報（システム）を保存してタイトルへ\nクリア情報（システム）を保存しないでタイトルへ	Save clear data and go to the title\nGo to the title without saving clear data
+はい	Yes
+いいえ	No
+$L1一般設定	$L1General
+スキップ	Skip
+なし	Off
+あり	On
+既読無視	Skip all
+ジャンプ	Jump
+フォント	Font
+ゴシック	Gothic
+丸ゴシック	Rounded
+明朝	Mincho
+モダン	Modern
+文字表示の速度	Text speed
+一括	Instant
+速い	Fast
+普通	Normal
+遅い	Slow
+自動送りの速度	Auto speed
+1秒	1 s
+2秒	2 s
+3秒	3 s
+4秒	4 s
+5秒	5 s
+既読色の表示	Mark read text
+選択肢のみ	Choices
+設定を初期値に戻しますか？	Reset to the default settings?
+$L1音量設定	$L1Volume
+システム音量	System sounds
+BGM音量	Music
+効果音量	Effects
+ボイス音量	Voices
+$L1タッチ設定	$L1Touch
+ジャンプ（送り）	Jump (forward)
+ジャンプ（戻し）	Jump (back)
+巻き戻し	Rewind
+背面タッチパッドで	With the rear touchpad
+ジャンプする	Jump
+1つ前の選択肢まで巻き戻しますか？	Rewind to the previous choice?
+次の選択肢までジャンプしますか？	Jump to the next choice?
+セーブしますか？	Save here?
+上書きしますか？	Overwrite this save?
+ロードしますか？	Load this save?
+$L1セーブ中です。\n\n$S020セーブ中は、記録メディアを抜いたり、本体の電源を切らないで下さい。	$L1Saving.\n\n$S020Do not remove the storage media or turn off the system while saving.
+セーブが完了しました。	Save complete.
+読み込みエラーが発生しました。\nファイルが壊れている可能性があります。	A loading error occurred.\nThe file may be damaged.
+%04d年%2d月%3d日	%04d-%02d-%02d
+　セーブ　	Save
+　ロード　	Load
+ステータス	Status
+ 環境設定 	Settings
+タイトルへ	Title
+次の選択肢までジャンプ...	Jumping to the next choice...
+巻き戻しを実行しますか？	Rewind?
+ギブアップしますか？	Do you want to give up?
+野次馬達から次々と武器が投げ込まれる！	The onlookers throw in weapon after weapon!
+終了しますか？	Do you want to quit?
+練習を終了してもよろしいですか？	Do you want to end practice?
+ピンポン球	Ping Pong Ball
+軟球	Baseball
+バレーボール	Volleyball
+バスケットボール	Basketball
+かごごとバスケットボール	Basket of Basketballs
+スーパーボール	Super Ball
+消しゴム	Eraser
+チョーク	Chalk
+枕	Pillow
+甲子園の土	Koshien Soil
+うに	Sea Urchin
+かごごとうに	Basket of Urchins
+サッカーボール	Soccer Ball
+ラグビーボール	Rugby Ball
+卓球ラケット	Ping Pong Paddle
+バドミントンラケット	Badminton Racket
+テニスラケット	Tennis Racket
+ごぼう	Burdock
+太いごぼう	Thick Burdock
+うなぎパイ	Eel Pie
+田中さんの判子	Tanaka Family Seal
+斉藤さんの判子	Saito Family Seal
+あぶらとり紙	Cosmetic Paper
+高級あぶらとり紙	Fancy Cosmetic Paper
+ソフビ製のヒーロー	Vinyl Hero
+ソフビ製の怪人	Vinyl Phantom
+超合金のロボット	Diecast Robot
+乗れる車のおもちゃ	Ride-on Toy Car
+三輪車	Tricycle
+ママチャリ	Granny's Bike
+MP3プレイヤー(mini)	MP3 Player (mini)
+MP3プレイヤー(60GB)	MP3 Player (60GB)
+新聞紙	Newspaper
+週刊誌	Magazine
+名刺	Business Card
+お中元	Summer Gift
+毛布	Blanket
+体育館のネット	Gym Net
+虎模様のペルシャじゅうたん	Persian Tiger Carpet
+輪ゴム	Rubber Band
+銀玉鉄砲	Pellet Gun
+ゴム風船・小	Small Balloon
+ゴム風船・中	Medium Balloon
+ゴム風船・大	Large Balloon
+噛み捨てたガム	Chewed Gum
+バナナの皮	Banana Peel
+バケツ	Bucket
+ねずみ捕り	Mouse Trap
+ハンドソープ	Hand Soap
+洗顔用石けん	Facial Soap
+ボディーシャンプー	Body Shampoo
+コロコロ	Lint Roller
+ほうき	Broom
+モップ	Mop
+トイレブラシ	Toilet Brush
+ぞうきん	Dust Rag
+ねずみ花火	Firecrackers
+ロケット花火	Skyrocket
+打ち上げ花火	Fireworks
+ミニカー	Mini Car
+ラジコン	RC Car
+ペーパークラフト（飛行機）	Papercraft (Plane)
+ペーパークラフト（ステゴザウルス）	Papercraft (Stegosaurus)
+ペーパークラフト（姫路城）	Papercraft (Himeji Castle)
+ペーパークラフト（機動戦艦）	Papercraft (Battleship)
+粘着テープ	Sticky Tape
+ガムテープ	Box Tape
+工業用耐熱超強力粘着テープ	Super Industrial Tape
+スティックのり	Glue Stick
+業務用液状のり	Industrial Glue
+瞬間接着剤	Instant Glue
+歯ブラシ	Toothbrush
+電動歯ブラシ	Electric Toothbrush
+キッチンミトン	Kitchen Mitt
+割り箸	Chopsticks
+トング	Tongs
+ペンチ	Pliers
+洗濯バサミ	Laundry Peg
+アルミピンチ	Aluminum Peg
+クリップ式小型扇風機	Small Clip-on Fan
+おもちゃのナイフ	Toy Knife
+あおひげ	Bluebeard
+ボクシンググローブ	Boxing Gloves
+パドル	Paddle
+三節棍	Three-section Staff
+黒板消し	Chalk Eraser
+寝袋	Sleeping Bag
+かなぶん	Drone Beetle
+手品セット	Magic Set
+弓曳童子	Child Archer Figure
+実験プリズムキット	Prism Kit
+３Ｄ眼鏡	3D Glasses
+デジタルカメラ	Digital Camera
+爪切り	Nail Clipper
+トイレットペーパー	Toilet Paper
+数取器	Tally Counter
+サイコロ	Dice
+猫	Cat
+猫１匹	1 Cat
+猫２匹	2 Cats
+猫３匹	3 Cats
+猫４匹	4 Cats
+猫５匹	5 Cats
+猫６匹	6 Cats
+猫７匹	7 Cats
+猫８匹	8 Cats
+猫９匹	9 Cats
+猫１０匹	10 Cats
+猫１１匹	11 Cats
+猫１２匹	12 Cats
+ぺんぎんぬいぐるみ	Plush Penguin
+ノート	Notebook
+レプリカノリムネ	Replica Norimune
+マシンガン	Machine Gun
+ストレルカ	Strelka
+ヴェルカ	Belka
+ヴェルカ＆ストレルカ	Belka & Strelka
+ビーだま	Marbles
+べーごま	Beigoma
+日傘	Parasol
+薄っぺらい本	Thin Book
+サイバーヨーヨー	Cyber Yoyo
+ウィルス	Virus
+電磁バリア	EM Barrier
+ライトセイバー	Lightsaber
+ビームライフル	Beam Rifle
+メガバズーカランチャー	Mega Bazooka Launcher
+竹刀	Shinai
+授業中にちぎって投げつける奴がいるからな、それは許可しよう(By恭介)	People tear bits off and throw them in class. Allowed. (Kyousuke)
+まあ、投げつけてもいいだろ。教師もそうする奴がいるからな(By恭介)	Sure, throw it. Some teachers do that too. (Kyousuke)
+枕投げの要領で投げつけてよし(By恭介)	Throw it, pillow fight style. (Kyousuke)
+願掛けとして投げつけてよし(By恭介)	Throw it for good luck. (Kyousuke)
+投げつけるために生まれてきたようなフォルムだな。投げつけることを許可しよう(By恭介)	That shape was born to be thrown. Throwing is allowed. (Kyousuke)
+男子はやわっこいラバー部分でのみ攻撃可とする(By恭介)	Boys may only hit with the soft rubber. (Kyousuke)
+男子はやわっこい網の部分でのみ攻撃可とする(By恭介)	Boys may only hit with the soft net. (Kyousuke)
+前テレビでごぼうで殴りあいしてたから、それは直接叩きつけてよし(By恭介)	I saw a burdock fight on TV, so go ahead and hit with it. (Kyousuke)
+すでに真人がこれで戦っていたな。よし、叩きつけることを許可しよう(By恭介)	Masato already fought with this. OK, hitting is allowed. (Kyousuke)
+手で動かして、あくまでもヒーローに戦わせること(By恭介)	Move it by hand; the hero does the fighting. (Kyousuke)
+手で動かして、あくまでも怪人に戦わせること(By恭介)	Move it by hand; the phantom fights. (Kyousuke)
+手で動かして、あくまでもロボットに戦わせること(By恭介)	Move it by hand; the robot does the fighting. (Kyousuke)
+リズミカルに踊って攻撃することを可とするが、音楽に没頭しているから目は閉じること(By恭介)	You may attack by dancing, but you're lost in the music, so close your eyes. (Kyousuke)
+男子は羽虫を追い払うようにはたくことを許可しよう(By恭介)	Boys may swat with it, as if chasing off a fly. (Kyousuke)
+まあ、指でっぽうで撃ってもいいだろ。子供もそうして遊ぶぐらいだ(By恭介)	Sure, shoot it off your finger. Even kids play like that. (Kyousuke)
+本当は人に向けちゃ危険なのでマネしないように(By恭介)	It's dangerous to aim at people. Don't copy. (Kyousuke)
+組み立てて完成したら、ぶつけてよしとしよう。どうせ紙だしな(By恭介)	Once it's built, you can throw it. It's only paper. (Kyousuke)
+虫嫌いな女子に対しては効果的な武器だな(By恭介)	Works well on girls who hate bugs. (Kyousuke)
+まあ、必死な時は乱舞もするだろう。舞わせてよしとする(By恭介)	Desperate times call for wild dances. Let it fly. (Kyousuke)
+９９９９でカウントストップできたらその時点で相手の負けとする(By恭介)	If you max it out at 9999, your opponent loses on the spot. (Kyousuke)
+ゾロ目が出たら相手が即死、としよう(By恭介)	Matching dice are an instant kill. (Kyousuke)
+叩くことを許可しよう。男子に対してだけは、本気で叩くことを許可する(By恭介)	Hitting is allowed. Against boys, you may even hit for real. (Kyousuke)
+「おまんら、許さんぜよ！」と言ったら攻撃を許可しよう(By恭介)	You may attack if you say 'I won't forgive you!' (Kyousuke)
+%sは『%s』の称号を得た！	%s received the title '%s'!
+バトルランキング暫定王者	Provisional Battle King
+%sは『%s』を返上して『バトルランキング暫定王者』の称号を得た！	%s gave up '%s' to become the 'Provisional Battle King'!
+%sは『バトルランキング暫定王者』の称号を得た！	%s became the 'Provisional Battle King'!
+リプレイ	Replay
+リプレイ（$V(%d)）%s	Replay ($V(%d)) %s
+%sの元に『%s』が集まった！	%s was joined by %s!
+%sの元に『%s』が現れた！	%s was met by %s!
+%sの元に『%s』が駆けつけた！	%s got help from %s!
+%sは『%s』を手に取った！	%s picked up: %s!
+%sは『%s』を選び取った！	%s chose: %s!
+女子は丸めてブレード化してよし(By恭介)	Girls may roll it up. (Kyousuke)
+さて、どうしよう…。	Now what do I do...
+さて、どうしよう…。センターがいないから変則的でよくわからない…。	Now what do I do... It's odd without a center fielder...
+変えるならこれが最後だ。このままでいくか慎重に決めよう。	Last chance to change it. I should decide carefully.
+さすが恭介。こんなに早くぱぱっと決めて、しかもちゃんと考えてある…。	That's Kyousuke. He decided so fast, yet it's well thought out...
+鉄壁の内野陣だ…。って、単に自分を囲んでほしいだけのポジションじゃん！	An iron infield... Wait, you just want everyone surrounding you!
+お、意外にまともだ。…って、真人がふたりもいるじゃん！	Oh, not bad. ...Wait, there are two Masatos!
+異世界だ…。	Another world.
+可能でもお断りします…。	Even if I could, no.
+彼らは誰に何を問いかけているのだろう…。	Who are they asking, and what...?
+「こんなにみそ汁のめないよ！」	"I can't drink all this miso!"
+「こんなにみそ汁のめねーよ！」	"Hey, I can't drink all this!"
+「ご飯とおにぎり、かぶってるじゃないか！」	"Rice and onigiri? That's rice twice!"
+「ご飯とおにぎり、かぶってるじゃねぇか！」	"Hey, rice and onigiri? That's rice twice!"
+「ご飯がかぶってるじゃないか！」	"You gave me rice twice!"
+「ご飯がかぶってるじゃねぇか！」	"Hey, you gave me rice twice!"
+「サンキュー！」	"Thank you!"
+「どれだけゼリー食わせたいんだよ！」	"How much jelly must I eat!?"
+「皿しかないじゃないか！」	"There's only a plate!"
+「皿しかないじゃねーか！」	"Hey, only a plate!?"
+「キャベツ定食かよ！」	"A cabbage meal!?"
+「おかず足りてないじゃないか！」	"There aren't enough sides!"
+「おかず足りてないじゃねーか！」	"Hey, not enough sides!"
+「みそ汁がないじゃねーか！」	"Hey, where's my miso!?"
+「ゼリーだけじゃないか！」	"There's only jelly!"
+「ゼリーだけじゃねーか！」	"Hey, only jelly!?"
+「ゼリーだらけじゃないか！」	"It's nothing but jelly!"
+「ゼリーだらけじゃねーか！」	"Hey, nothing but jelly!"
+「これっぽっちで何を食えってんだよ！」	"How is this supposed to fill me up!?"
+「こんなに食ったら胃がもたれるだろ！」	"I'll be sick if I eat all this!"
+「こんなに食えないんだが…」	"I can't eat this much..."
+「これで合ってるのか…？」	"Is this correct...?"
+「これなんかおかしくないか？」	"Isn't something off here?"
+「これなんかおかしくねーか？」	"Hey, isn't something off?"
+「おい、なんだよこりゃあ！」	"Hey, what's all this!?"
+「何も載ってないんだけど…」	"There's nothing on it..."
+「何も載ってないんだけど？」	"There's nothing on it?"
+「ゼリーがないんだけど…特に欲しいわけじゃないけど」	"There's no jelly... Not that I wanted any."
+「なんでカツが乗ってんのよ！」	"Why is there a cutlet!"
+「なんでカツが乗ってんのよ…」	"Why is there a cutlet..."
+「このエビフライはなに！？」	"What's with this prawn!?"
+「フライなんて頼んでないわよ？」	"I didn't order anything fried?"
+「ゼリーしかないんだけど？」	"There's only jelly?"
+「ゼリーこれで合ってるの？」	"Is this jelly right?"
+「ゼリー定食かしら…？」	"A jelly meal...?"
+「こんな高カロリーな定食頼んでないわよ！？」	"I didn't order this many calories!?"
+「なにっこの組み合わせ！？」	"What is this combo!?"
+「よく堂々とこんなトレイ渡せるわね…」	"You serve this with a straight face?"
+「ご飯とゼリーだけでどうするんだよ！」	"What do I do with rice and jelly!?"
+「ご飯とゼリーだけでどうすんだよ！」	"What do I do with rice and jelly!"
+「な、なんだ！？　鈴の様子がいつもと違うぞ！？」	"Wh-What!? Rin isn't acting like usual!?"
+「こ、こいつは…」	"Th-This is..."
+$t恭介$d「よし、終わろう。いい汗かいたな」	$tKyousuke$d"That's it. Good workout!"
+$t恭介$d「よし、終わろう。日に日によくなっていくじゃないか、さすがだな」	$tKyousuke$d"That's it. You're getting better every day, nice!"
+$t恭介$d「よし、いったん休憩にしよう」	$tKyousuke$d"Aight, break time."
+$t恭介$d「よし、ここらで休憩にしよう」	$tKyousuke$d"Aight, let's rest."
+$t恭介$d「よし、今日はこのくらいにしておこう」	$tKyousuke$d"Aight, let's call it a day."
+$t恭介$d「よし、今日はここまでだ」	$tKyousuke$d"That's all today."
+$t恭介$d「よし、次はこっちだ！」	$tKyousuke$d"Over here next!"
+$t恭介$d「理樹、今度はこっちだ！」	$tKyousuke$d"Riki, this way!"
+$t恭介$d「理樹、次はここだ！」	$tKyousuke$d"Riki, here!"
+$t恭介$d「しまっていくぞ！」	$tKyousuke$d"Look alive!"
+$t恭介$d「じゃあ、始めるぞ！」	$tKyousuke$d"Let's start!"
+$t恭介$d「練習開始だ！」	$tKyousuke$d"Begin!"
+$t恭介$d「練習再開だ！」	$tKyousuke$d"Resume!"
+$t恭介$d「バッティングと守備練習スタートだ！」	$tKyousuke$d"Start batting and fielding!"
+$t恭介$d「試合までまだあるが、気を抜くなよ！」	$tKyousuke$d"There's time, but stay sharp!"
+$t恭介$d「試合はもうすぐだ。しまっていくぞ！」	$tKyousuke$d"The game's soon. Look alive!"
+$t恭介$d「明日は試合だ、理樹、しまっていくぞって声を掛けろ！」	$tKyousuke$d"Game's tomorrow! Riki, call out 'Look alive!'"
+$t理樹$d「うわっ、だいじょうぶ！？」	$tRiki$d"Whoa, are you okay!?"
+$t小毬$d「痛いけどだいじょうぶ～」	$tKomari$d"Ow, but I'm okay～"
+幸い、怪我はなかったみたいだ。	Luckily, no one got hurt.
+$t理樹$d「クドーっ、大丈夫！？」	$tRiki$d"Kud, are you OK!?"
+$tクド$d「わ、わふー…とらぶるてりぶるあくしでんとです…」	$tKud$d"W-Wafu... a toraburu teriburu akushidento..."
+みんなも心配そうに駆け寄ったけど、たいしたことはなかったようだ。	Everyone ran over, worried, but it was nothing serious.
+「益体もない」	"Nonsense."
+「節操もない」	"No shame."
+「はるちんダイナミック投げー！！」	"Haruchin Dynamic Throw!!"
+「はるちん話がなげー！！」	"Haruchin talks a lot!!"
+「はるちんうなじがせつなげー！！」	"Haruchin's nape is wistful!!"
+「最後まで言わせて～」	"Let me finish～"
+「そもそも何も載ってないじゃないか！」	"There's nothing on the tray!"
+「そもそも何も載ってないじゃねーか！」	"Hey, there's nothing on the tray!"
+「ご飯がないじゃないか！」	"There's no rice!"
+「ご飯がないじゃねーか！」	"Hey, there's no rice!"
+「みそ汁がないじゃないか！」	"There's no miso soup!"
+「ありがとう！」	"Thanks."
+「ありがとよ！」	"Thanks."
+「ゼリーに埋め尽くされてるじゃないか！」	"Why is it all covered with jelly!?"
+「ゼリーに埋め尽くされてるじゃねーか！」	"Hey, why is there so much jelly!?"
+「こんなに食えないんだけど…」	"I can't eat all this..."
+「おいおい、間違ってるじゃないか！」	"Hey! It's totally not right!"
+「おいおい、間違ってるじゃねーか！」	"Hey! It's totally not right!"
+「おにぎりがないんだけど…」	"There's no onigiri..."
+「おみそ汁がないんだけど？」	"Where's my miso soup?"
+「おみそ汁がないんだけど…」	"There's no miso soup..."
+「ゼリーがないんだけど…」	"There's no jelly..."
+「ゼリーがないんだけど？」	"Where's my jelly?"
+「こんなにみそ汁飲めないんだけど…」	"I can't eat all this miso soup..."
+「このコロッケはサービスなの！？」	"Is this croquette a bonus!?"
+「カツなんて頼んでないんだけど…」	"I didn't order a cutlet..."
+「おにぎりにキャベツ！？」	"Onigiri with cabbage?"
+「ありがとう」	"Thanks."
+「ゼリーしかないんだけど…」	"There's only jelly..."
+「定食になってないじゃない！」	"That's not even a lunch set!"
+「むちゃくちゃじゃない！」	"This is a mess!"
+「ちょっと…これ真剣だったら怒るわよ…」	"Hey... I really hope it's a joke..."
+「ちょっと…これ真剣だったら怒るわよ！」	"Hey... I really hope it's a joke..."
+「何も載ってないじゃないか！」	"There's nothing on the tray!"
+「何も載ってないじゃねーか！」	"There's nothing on the tray!"
+「何も載ってないじゃないか…」	"There's nothing on the tray!"
+「ご飯だけじゃないか！」	"There's only rice!"
+「ご飯だけじゃねぇか！」	"Hey, there's only rice!"
+「コロッケカレーだ、ラッキー！」	"Croquette curry, how lucky!"
+「カツカレーだ、ラッキー！」	"Cutlet curry, how lucky!"
+「エビフライカレーだ、ラッキー！」	"Fried prawn curry, how lucky!"
+「ミックスフライカレーだ、ラッキー！」	"Assorted curry, how lucky!"
+「カレーにキャベツは合わないだろっ！」	"Cabbage doesn't go well with curry!"
+「カレーにキャベツは合わねーだろっ！」	"Cabbage doesn't go well with curry!"
+「そんなにハンバーグが食いたいのかい。球筋に出てるぜ？」	"Craving a hamburger that bad? It shows in your batting."
+「またハンバーグかい。球筋に出てるぜ？」	"Hamburgers again? It shows, Riki."
+「理樹はハンバーグが好きだなあ。球筋に出まくってるぜ？」	"You sure love hamburgers, Riki. It totally shows in it."
+「もうハンバーグはいいだろ、少しはハンバーグ以外のことも考えろよ」	"Give it a rest already, think of something besides hamburgers."
+「そんなにとんがりコーンが食いたいのかい。球筋に出てるぜ？」	"Craving Tongari Corn that bad? It shows in your batting."
+「またとんがりコーンかい。球筋に出てるぜ？」	"Tongari Corn again? It shows, Riki."
+「理樹はとんがりコーンが好きだなあ。球筋に出まくってるぜ？」	"You sure love Tongari Corn, Riki. It totally shows."
+「もうとんがりコーンはいいだろ、少しはとんがりコーン以外のことも考えろよ」	"Give it a rest already, think of something other than Tongari Corn too."
+「そんなに回転寿司でがりだけ食いまくりたいのかい。球筋に出てるぜ？」	"Craving conveyor belt sushi Gari that bad? It shows in your batting."
+「また回転寿司のがりかい。球筋に出てるぜ？」	"Gari again? It shows in your batting."
+「理樹は回転寿司のがりが好きだなあ。球筋に出まくってるぜ？」	"You sure love Gari, Riki. It totally shows in your batting."
+「もう回転寿司でがりはいいだろ、少しはがり以外のネタのことも考えてやれよ」	"Give it a rest already, think of something besides sushi bars and Gari."
+「そんなに餡の入っていない生八つ橋だけを食いたいのかい。球筋に出てるぜ？」	"Craving yatsuhashi with no bean paste? It shows in your batting."
+「また餡の入っていない生八つ橋かい。球筋に出てるぜ？　ほんとに餡なしのほうがいいのか？」	"Yatsuhashi again? It shows in your batting. You really want no red bean paste?"
+「理樹は餡の入っていない生八つ橋が好きだなあ。球筋に出まくってるぜ？」	"You sure hate bean paste in yatsuhashi, Riki. It totally shows."
+「もう餡の入っていない生八つ橋はいいだろ、少しは餡が入ってるほうの生八つ橋のことも考えてやれよ」	"Give it a rest already, think of something other than raw yatsuhashi with no red bean jam."
+「そんなにあきらかな毒キノコが食いたいのかい。球筋に出てるぜ？」	"Craving poisonous mushrooms that bad? It shows, Riki."
+「またあきらかな毒キノコかい。球筋に出てるぜ？」	"Poisonous mushrooms again? It shows, Riki."
+「理樹はあきらかな毒キノコが好きだなあ。球筋に出まくってるぜ？」	"You sure love poisonous mushrooms, Riki. It totally shows."
+「もうあきらかな毒キノコはいいだろ、せめて食えるキノコのことを考えろよ」	"Give it a rest already, at least think about edible mushrooms."
+「そんなに真っ黒に変色したバナナが食いたいのかい。球筋に出てるぜ？」	"Craving bruised bananas that bad? It shows in your batting."
+「また真っ黒に変色したバナナかい。球筋に出てるぜ？」	"Bruised bananas again? It shows in your batting."
+「理樹は真っ黒に変色したバナナが好きだなあ。球筋に出まくってるぜ？」	"You sure love blackened bananas, Riki. It totally shows."
+「もう真っ黒なバナナはいいだろ、少しは食べ頃の黄色いバナナのことも考えろよ」	"Give it a rest already, think about ripe yellow bananas sometimes too."
+「そんなにケチャップでハートマークが書かれたオムレツが食いたいのかい。球筋に出てるぜ？」	"Do you want to eat an omelette with a ketchup heart that bad? It shows in your batting."
+「またケチャップでハートマークが書かれたオムレツかい。球筋に出てるぜ？」	"Thinking about a heart-marked omelette again? It shows in your batting."
+「理樹はケチャップでハートマークが書かれたオムレツが好きだなあ。球筋に出まくってるぜ？」	"You sure love heart-marked omelettes, Riki. It totally shows in your batting."
+「もうケチャップでハートマークが書かれたオムレツはいいだろ、少しは地味なオムレツのことも考えろよ」	"Give it a rest already, think about ordinary omelettes sometimes too."
+「そんなに一か八かの生牡蠣が食いたいのかい。球筋に出てるぜ？」	"Want to risk your life on a raw oyster? It shows, Riki."
+「また一か八かの生牡蠣かい。球筋に出てるぜ？」	"Raw oyster roulette again? It shows, Riki."
+「理樹は一か八かの生牡蠣が好きだなあ。球筋に出まくってるぜ？」	"You sure love raw oyster gambles, Riki. It shows."
+「もう一か八かの生牡蠣はいいだろ、あたった時の苦しみも考えろよ」	"Give it a rest already. Think how painful food poisoning is."
+「そんなに足が１５本生えた未知の生物が食いたいのかい。球筋に出てるぜ？」	"Craving an unknown 15-legged lifeform that bad? It shows, Riki."
+「また足が１５本生えた未知の生物かい。球筋に出てるぜ？」	"15-legged lifeforms again? It shows, Riki."
+「理樹は足が１５本生えた未知の生物が好きだなあ。球筋に出まくってるぜ？」	"You sure love 15-legged lifeforms, Riki. It shows."
+「もう足が１５本生えた未知の生物はいいだろ、少しは八本や十本の足の生物のことも考えろよ」	"Give it a rest already, think about those lifeforms with 8 or 10 feet sometimes too."
+「そんなにヤクルトが飲みたいのかい。球筋に出てるぜ？」	"Craving yogurt that bad? It shows in your batting."
+「またヤクルトかい。球筋に出てるぜ？」	"Yogurt again? It shows, Riki."
+「理樹はヤクルトが好きだなあ。球筋に出まくってるぜ？」	"You sure love yogurt, Riki. It totally shows."
+「もうヤクルトはいいだろ、少しはヤクルト以外のことも考えろよ」	"Give it a rest already, think of something besides yogurt."
+「そんなに搾り立ての牛乳が飲みたいのかい。球筋に出てるぜ？」	"Do you want fresh milk that bad? It shows in your batting."
+「また搾り立ての牛乳かい。球筋に出てるぜ？」	"Fresh milk again? It shows in your batting."
+「理樹は搾り立ての牛乳が好きだなあ。球筋に出まくってるぜ？」	"You sure love fresh milk, Riki. It totally shows."
+「もう搾り立ての牛乳はいいだろ、少しは搾り立ての牛乳以外のことも考えろよ」	"Give it a rest already, think of something other than fresh milk too."
+「そんなにトロピカルなココナッツミルクが飲みたいのかい。球筋に出まくってるぜ？」	"Do you want tropical coconut milk that bad? It shows in your batting."
+「またトロピカルなココナッツミルクかい。球筋に出てるぜ？」	"Tropical coconut milk again? It shows in your batting."
+「理樹はトロピカルなココナッツミルクが好きだなあ。球筋に出まくってるぜ？」	"You sure love coconut milk, Riki. It totally shows in your batting."
+「もうトロピカルなココナッツミルクはいいだろ、少しはココナッツミルク以外のことも考えろよ」	"Give it a rest already, think of something other than tropical coconut milk too."
+「そんなにエロティックなジュースが飲みたいのかい。球筋に出てるぜ？」	"Do you want erotic juice that bad? It shows in your batting."
+「またエロティックなジュースかい。球筋に出てるぜ？」	"Erotic juice again? It shows in your batting."
+「理樹はエロティックなジュースが好きだなあ。球筋に出まくってるぜ？」	"You sure love erotic juice, Riki. It totally shows in your batting."
+「もうエロティックなジュースはいいだろ、少しはエロティックなジュース以外のことも考えろよ」	"Give it a rest already, think of something other than erotic juice too."
+「そんなにマヨネーズが飲みたいのかい。球筋に出てるぜ？」	"Craving a drink of mayonnaise? It shows in your batting."
+「またマヨネーズかい。球筋に出てるぜ？」	"Mayonnaise again? It shows, Riki."
+「理樹はマヨネーズが好きだなあ。球筋に出まくってるぜ？」	"You sure love mayonnaise, Riki. It totally shows."
+「もうマヨネーズはいいだろ、少しはマヨネーズ以外のことも考えろよ」	"Give it a rest already, think of something besides mayonnaise."
+「そんなに熱いコーヒーをストローで飲みたいのかい。球筋に出てるぜ？」	"Craving hot coffee through a straw? It shows in your batting."
+「また熱いコーヒーをストローでかい。球筋に出てるぜ？」	"Hot coffee through a straw again? It shows, Riki."
+「理樹は熱いコーヒーをストローで飲むのが好きだなあ。球筋に出まくってるぜ？」	"You sure love hot coffee through a straw, Riki. It totally shows."
+「もう熱いコーヒーをストローで飲むのはいいだろ、火傷するってことも学習しろよ」	"Give it a rest already. You'll always get burned that way, you know."
+「そんなにカルピスを原液のまま飲みたいのかい。球筋に出てるぜ？」	"Craving undiluted Calpis that bad? It shows in your batting."
+「またカルピスの原液かい。球筋に出てるぜ？」	"Undiluted Calpis again? It shows, Riki."
+「理樹はカルピスの原液が好きだなあ。球筋に出まくってるぜ？」	"You sure love undiluted Calpis, Riki. It totally shows."
+「もうカルピスの原液はいいだろ、少しは割って飲めよ」	"Give it a rest already. Mix it with some water."
+「やるな！」	"Pretty cool."
+「やるじゃないか！」	"I'm impressed..."
+「よし、きた！」	"I've got it!"
+「いいぞ！」	"Nice!"
+「よし、ターキーだ！」	"Nice, turkey!"
+「すごいじゃないか！」	"Isn't this great!"
+「三連続だぜ！」	"Three in a row!"
+「こいつはびっくりだぜ！」	"He's full of surprises!"
+「よん！」	"Four!"
+「ふゅ～」	"Fuyuu～"
+「ご！」	"Five!"
+「まさか、ここまでとはっ」	"Is that all you've got!?"
+「ろくっ、とすげぇぞ！」	"Six. Holy crap!"
+「すげぇ…とんでもないダイヤの原石だぜ」	"Wow... Never expected such a raw diamond."
+「これで、ななかよっ！」	"This makes it seven!"
+「もっと昔から野球やってたら、プロ目指せたぜ…」	"Keep playing and you could even go pro..."
+「はちっ、奇跡か！？」	"Eight! A miracle!?"
+「おまえは野球をするために生まれてきたんじゃないか！？」	"Weren't you born to play baseball!?"
+「きゅう！　ありえねぇぜ！」	"Nine! Impossible!"
+「おまえ、こんなところでくすぶってていいのか、すごい才能じゃないかっ！」	"Why are you wasting your time here, you have some serious talent!"
+「じゅう、っと、なんなんだ、おまえ！？」	"Ten... What the hell are you!?"
+「いますぐプロの門を叩け」	"You could beat the pros!"
+「じゅういちっ、ひゅ～！」	"Eleven, o-hoo!"
+「もうおまえのすごさはわかったから」	"Enough, I get how great you are."
+「じゅうにっ、おまえはバッティングの神様だ！」	"Twelve, you're a God of Batting!"
+「そろそろこれ終わろうぜ」	"Let's wrap it up."
+「飽きてきたんだが」	"I'm already tired."
+「もう十分おまえはすごいぜ」	"Enough, you're doing great."
+「ちょっと褒められたからって調子に乗ってるなっ」	"It was just a compliment, don't get cocky!"
+「むしろ、不気味だぞ」	"You're scaring me."
+「どれだけ運動神経いいんだよ、おまえ」	"Just how good are you at sports?"
+「えいっ」	"Here I go"
+「どうだっ」	"Nice name?"
+「まだまだっ」	"There's more."
+「続けっ」	"Go on!"
+「いけるっ」	"You got this!"
+「奇跡をっ」	"A miracle..."
+「すごいぞっ」	"Awesome!"
+「やっほーぅ！」	"Yahhooo!"
+「はは、止まらないよ」	"Haha, can't help it."
+「ははは、笑うしかないよ」	"Hahaha, I can only laugh."
+「すごいチームワークだよ！」	"Wonderful teamwork!"
+「みんな、ありがとう！」	"Thank you, everyone!"
+「僕はずっと忘れないよ！」	"I'll never forget this!"
+「はっ！」	"Oh."
+「狙ったわけじゃないが猫の苦しみがわかったかっ」	"I wasn't aiming at you, but now you get the cats."
+「今のは猫たちからの一球だ」	"That ball was from the cats."
+「ご、ごめん！」	"S-sorry."
+「うわ…」	"...Whoa."
+「えらいことになった…」	"Now I've done it..."
+「いたそうだ…」	"That must hurt..."
+「…すまん」	"Sorry..."
+「てもとが狂った…」	"My hand slipped..."
+「んっ」	"...Ah!"
+「ほっ」	"Phew..."
+「よっ」	"YO!"
+「ていっ」	"Tei!"
+「おっ」	"Oh..."
+「あぶなっ」	"Careful!"
+「あたしかっ！　あたしのせいなのか！？」	"Was it me!? Was it my fault!?"
+「うあぁっ、大丈夫か！？」	"Uaaa, you all right!?"
+「しまったあぁぁ！」	"Oh no!"
+「はっ！？」	"Oh."
+「やってしまった！！」	"I didn't mean to!!"
+「こらー！」	"Heyy!"
+「こらっ」	"Hey!"
+「なにすんじゃっ」	"What was that!"
+「かわいそうだろ！」	"That's so pitiful!"
+「なああぁっ！？」	"Whaaa-!?"
+「いたそーだろっ！」	"You hurt it!"
+「あんなに鳴いてるだろっ！」	"You made it cry!"
+「あたしに寄ってこなくなるだろっ！」	"They'll avoid me because of you!"
+「またかっ」	"Not done!?"
+「なんど当てるんだっ」	"How many is that!?"
+「狙ってるのかっ」	"Aiming at them!?"
+「これで何度目だっ」	"How many is that now!"
+「おまえ猫きらいなのかっ」	"Do you hate cats!?"
+「あたしもおまえにぶつけるぞっ」	"I'm gonna hit you!"
+「なんだ猫で嫌な思い出でもあるのかっ」	"Did a cat hurt you once, or what!?"
+「猫に八つ当たりかっ」	"Don't blame the cats!"
+「そんなことし続けて楽しいかっ」	"Is that your idea of fun!?"
+「理樹なんて嫌いだっ」	"I hate you, Riki!"
+「ふかーっ！」	"Fuka--!"
+「おまえは…死ぬ」	"You're gonna die!"
+「理樹、めっだ！」	"Riki, bad!"
+「そんなことしたらめーっ！　だっ」	"You must not do that!"
+「ほわぁー！？」	"Howaa-!?"
+「う、うえぇーんっ」	"U, uee-n!"
+「はらほろひれー」	"Ha ra ho ro hi..."
+「はうぁ～…きゅう」	"Hauu～... it came."
+「ああう～」	"Ah, auu..."
+「ふええっ」	"Fuuee!?"
+「あぶなーいっ」	"Careful～!"
+「こっちきたーっ」	"It came here～!"
+「とったよ～」	"I got it～"
+「げっとですよ～」	"We got a point～"
+「うんー」	"Yep."
+「おっけーですよ～」	"Okay～"
+「うまくできたよー」	"I made it."
+「すぐなげるよー」	"Throwing back～"
+「ばっくほーむー」	"Back home!"
+「きゃっちー」	"Catch!"
+「ちょっとまってねー」	"Wait a little."
+「かえすよ～」	"Sending it～"
+「たらった～」	"Ta-daah～"
+「今日が私のきゃっち記念日ー」	"It's my catching anniversary!"
+「はいっ！」	"OK!"
+「ばっちりー」	"Bull's eye."
+「ふぁいんぷれ～」	"Fine play～"
+「おっけーだねー」	"It's okay～"
+「とれたよ～」	"It's gone～"
+「あぶないあぶないー」	"Watch out-!"
+「らんらんら～」	"Lan lan la～"
+「ふんふんふーん」	"Phun phun phu-n～"
+「ふえ～」	"Fue?"
+「たのしいねー」	"This is fun～"
+「おちゃらかほいっ」	"My dolly has the flu."
+「いちろーさんがまきばでれーざーびーむ～」	"Ichiro-san threw a laser beam at a farm."
+「恭介さん直伝とうほうっ」	"Kyousuke-san's own throw!"
+「容易い」	"Easy."
+「うむ」	"Yeah."
+「この程度か」	"Is that all?"
+「ちゃんと打て」	"Hit it properly."
+「まだまだだな」	"Still not there."
+「猫どかせ」	"Move, cats!"
+「まあがんばれ」	"Well, good luck."
+「見るといい」	"Watch this."
+「ふっ」	"Hmph."
+「甘い」	"Futile."
+「抜かせん」	"It's mine."
+「イリュージョンだ」	"It's an illusion."
+「残像だ」	"Too slow"
+「アウトだ」	"Out!"
+「次回にチャレンジ」	"Bring on a challenge."
+「フフフ…」	"...Fufufu."
+「フハハハハハハハ」	"Fuhahahahahahaha!"
+「造作もない」	"No trouble."
+「つかもうぜ」	"Find them."
+「追いかけろ」	"Go find them"
+「ちなみに結構疲れる」	"I'm getting tired."
+「何故ボールが白いか知っているか」	"Know why baseballs are white?"
+「何か別の競技のほうが向いてるんじゃないか」	"Maybe you should try some other sport."
+「たまには『恐怖・消える打球』くらい打ってくれ」	"Won't you hit a 'Terror: Vanishing Ball' or so?"
+「内野くらい越えろ」	"Clear the infield..."
+「ほら」	"There."
+「ふん」	"Humph..."
+「手緩いな」	"Slow, huh?"
+「はっはっは」	"Ha ha ha."
+「ふむ」	"...Hmm."
+「返すぞ」	"Take it."
+「うめにゃー・ばりーとー（いたいですー）」	"U menya bolit (It hurts)!"
+「ばりーと・がらばー（頭が痛いですー）」	"Bolit golova (My head hurts)!"
+「ばりーと・じおー（おなかがいたいですー）」	"Bolit zhivot (My stomach hurts)!"
+「わふっ！」	"Wafu!?"
+「ばりーとー！（いたいっ）」	"Bolit (Hurts)!"
+「でんじゃぁーですっ」	"There is danger!"
+「ぁうちーっ」	"Ouch!"
+「うゃ～っ」	"Uyaa!"
+「ふゃーっ」	"Fuyaa!"
+「はいっ」	"OK!"
+「あじーん！」	"Odin!"
+「どう゛ぁ！」	"Dva!"
+「とぅり！」	"Tri!"
+「ちとーり！」	"Chetire!"
+「びゃーち！」	"Pyat!"
+「しぇすちー！」	"Shest!"
+「はい、わん・つー！」	"Okay, wan tsu-!"
+「おちゃのこさいさいっ！」	"That was a breeze!"
+「朝飯前ですっ」	"Piece of cake!"
+「いえす、まいろーどっ」	"Yes, my lord!"
+「いえっさー！」	"Yessir!"
+「窓はあくのーですっ」	"Okno means window!"
+「きゃっちんぐ！　あいむきゃっちんがーですっ！」	"Kyacchingu! Aimu kyacchinga-!"
+「すいえー！」	"Sem!"
+「う゛ぉーすみー！」	"Vosem!"
+「じぇーびゃー！」	"Devyat!"
+「じぇーしゃー」	"Devyat!"
+「あじなーつぁー！」	"Odinnadtsat!"
+「にちぇぼー！」	"Nichego!"
+「はらしょ～」	"Horosho～"
+「だーだー！」	"Da, da!"
+「せいびんぐ！　あいむせいびんがーですっ！」	"Seibingu! Aimu seibinga-!"
+「すろーいんぐ！　あいむすろーいんがー…長いのですっ」	"Suro-ingu! Aimu suro-inga-... So hard to say..."
+「ほりゃさっ」	"Horyasa!"
+「はいはい」	"Right, right."
+「キャッチですヨ」	"It's a catch!"
+「バッチリですヨ」	"That was perfect."
+「とったー」	"Caught!"
+「げーっと」	"Got it!"
+「天才的っ」	"Genius!"
+「華麗だねー」	"Nice, right?"
+「見て見て～」	"Watch this～"
+「ライアンもびっくり！」	"Even Ryan's surprised!"
+「私に任せてっ」	"I've got it!"
+「私のボールっ」	"My ball!"
+「足元が怖いですネ」	"Got cold feet?"
+「猫じゃまーっ」	"Move it, cat!"
+「はるちんうまいっ」	"Haruchin good!"
+「まだまだ～」	"Not yet～"
+「むちむちぼーるっ」	"Moshi moshi ball!"
+「ファンブル！」	"Fumble!"
+「最低だね！」	"That was low!"
+「ふんっ！」	"Humph..."
+「ダメな子返上！」	"Not useless now!"
+「ヤクタタズってゆーなー！」	"Don't say I'm useless!"
+「はるちんウルトラ投げー！！」	"Haruchin Ultra Throwing!!"
+「それっ」	"There!"
+「こりゃさっ」	"Look here!"
+「こっちかっ」	"This way!?"
+「はいはいーっ」	"Yeah, yeah!"
+「がんばってるよん」	"I'm trying my best."
+「とれるとれる～」	"I'll get it～"
+「よわいね～」	"So weak～"
+「アウトですヨ」	"You are out!"
+「ゲッツーですヨ」	"Double play!"
+「ファインプレーっ」	"Fine play!"
+「メジャーも目じゃないですヨ」	"This isn't the majors."
+「やふー！」	"Yahoo!"
+「えきさいと！！」	"Exciting!!"
+「ナチュラルハイ！」	"Natural high!"
+「おーらいー」	"Alright!"
+「うまいっ」	"Sweet!"
+「おしゃまんべ！」	"Oshambe!"
+「タンヤオ！」	"Tan yao!"
+「フルハウスっ」	"Full house!"
+「山田佐藤斉藤宇野！」	"Yamada Satou Saitou!"
+「最高だね！」	"The best one!"
+「ほーっ！」	"Ho-!!"
+「じゃーんぷっ」	"Jump!"
+「だーいぶっ」	"Dive!"
+「はるちんかっこいーっ！！」	"Haruchin's awesome!!!"
+「華麗にキャッチ！」	"Splendid catch!"
+「とびまーすっ」	"Juump!"
+「服汚れますネ」	"My clothes...!"
+「はるちんまくすぱわー！」	"Haruchin Max Power!"
+「ていっ！」	"Tei!"
+「ぬかせるかーっ」	"You can't escape!"
+「余裕でキャッチ！」	"That was easy!"
+「とんでとんでーっ」	"Fly, fly!"
+「えへへっ」	"Ehehe!"
+「ありゃりゃ？」	"Unbelievable..."
+「しっぱいしちゃった」	"Think I messed up..."
+「ドンマイですヨ」	"Don't mind!"
+「あーまあそんな日もありますヨ」	"Well, some days are like this."
+「はるちんも筆の誤り！」	"Even Haruchin slips up!"
+「お静かに」	"Quiet, you!"
+「邪魔しないように」	"Don't get in the way."
+「危ないですよ？」	"That was risky!"
+「狙ってませんか」	"Why not aim?"
+「…守備、やってません」	"...Defense not working."
+「他の方を」	"Other way?"
+「最悪です…」	"...Awful."
+「犬も歩けば棒に当たる、とは言いますが…」	"Every dog has its day, as they say..."
+「気をつけてください」	"Please be careful."
+「また、ぶつけましたね」	"And you hit me again."
+「わたしに何か恨みでも…」	"Do you hold a grudge...?"
+「ひゅークール！」	"Whoo, cool!"
+「クリア！」	"Clear!"
+「グゥッ！」	"Guu!"
+「エキサイティング！」	"Exciting!"
+「イッツミラクゥ！」	"It's a miracle!"
+「ソーグッ！」	"So good!"
+「ナイス！」	"Nice!"
+「やっ」	"Ya!"
+「はっ」	"Oh."
+「たっ」	"Ta!"
+「そーれっ」	"Here ya go."
+「やあっ」	"Yaa!"
+「とうっ」	"Dou!"
+「ふんっ」	"Humph..."
+「てあっ」	"Hyah!"
+「たあっ」	"Taah!"
+「いてっ！」	"Ouch!"
+「ごふっ」	"Guph!"
+「ぐふっ」	"Gufu..."
+「うぐっ」	"Ugh..."
+「…ごめん！」	"I'm sorry."
+「うわぁ…」	"Uwaa."
+「わちゃー…」	"Ouchie..."
+「やっちゃった…」	"Now I did it..."
+「そんなぁ…」	"No way..."
+「ああ、またっ」	"Eep, again..."
+「今の自ら当たりにいったよね！？」	"Wasn't that its own fault!?"
+「今のはよけてよっ」	"You could dodge that."
+「えぇー…」	"Eh～!?"
+「ええっ！？」	"Huh..."
+「ええー」	"Eeh～..."
+「えええーっ」	"Eehh..."
+「しゃあーっ！！」	"Aight"
+「よしきたーーっ！！」	"All right, here I go!"
+「待ってました！」	"Been waiting!"
+「ひっさーーーつっ！」	"Fiiniishiing!"
+「おらおらああぁーーっ！」	"Oraoraaaa!"
+「うおりゃあああぁぁぁーーっ！！」	"Uoriiaaaaaaaaa!!"
+「甘いぜ！　何年バッターやってんだよっ！」	"Naive! How long have you been batting!?"
+「まだまだこんなもんじゃなかったはずだぜ！？」	"That can't be all you've got, can it!?"
+「あの頃のおまえを取り戻せよ！！」	"Return to your former glory!"
+「もっとすごかったはずだぜ、おまえは！！」	"I thought you were better than that!"
+「こんなところでくすぶってんじゃねぇよ！！」	"This is no time to be sitting around!"
+「おまえ誓ったろ、忘れたけどさ！」	"We promised! ...Forgot what, tho!"
+「ふたりだけの約束だったはずだろ、みんなに言って回ったけどさ」	"It was a promise between just us two! Though I told everyone."
+「あの頃のおまえはハングリーだったぜっ、若干肥えてたけどさ」	"You were hungry back then. You were kinda fat though."
+「もっと飢えるんだ、飢える゛ん゛だあ゛ぁ゛ぁ゛…」	"You should starve more, s-t-a-r-v-e..."
+「故郷に錦飾りたいんだろ、おまえはっ」	"Don't you want to go home a hero?"
+「こんなところで立ち止まってんじゃねぇ…おまえは進めよ！」	"You can't stop here... You must move forward!"
+「ぐふっ…」	"Gufu..."
+「ごぼっ！！」	"Goho!"
+「うっ！」	"Ugh!"
+「うおぅっ…！」	"Uoogh..."
+「うらああああぁぁぁーーっ！！」	"Uraaaa!"
+「そりゃあぁーーーーっ！！」	"Soryaa!"
+「はぁっ！」	"Haa!"
+「ふっ！」	"Hmph."
+「せいっ！」	"Sei!"
+「見えたっ！」	"I can see it!"
+「めーん！」	"Meeen!"
+「まーん！」	"Maaan!"
+「なんてことない」	"Piece of cake."
+「はっはっは、おまえも腕を上げたじゃないか」	"Hahaha, you're improving too, aren't you?"
+「よし」	"Yeah!"
+「どうだ」	"How's it?"
+「いいだろう」	"...Very well."
+「よし、いいぞ！」	"Keep it up!"
+「よしきた！」	"I've got it!"
+「オーケー！」	"Okay?"
+「いい感じだ」	"Not bad."
+「いいんじゃないか？」	"Isn't it fine?"
+「あらよっと」	"There you go."
+「おやすいご用だ」	"That was simple."
+「もっと強いの打っていいんだぜ？」	"Why don't you hit harder?"
+「まだまだこんなんじゃ燃えねーな」	"Nobody gets fired up by that."
+「もっと熱くなろうぜ」	"You need more heat."
+「いやっほーぅ！」	"Yahooo!"
+「朝飯前だ」	"Easy as pie."
+「理樹は花粉症じゃなかったかい」	"Allergic to pollen, Riki?"
+「か弱いおまえの心のような球だな」	"Weak ball, weak heart."
+「そろそろ慣れてきたかい」	"Getting used to it?"
+「もっとすごいのくれよ」	"Hit a better one."
+「なにを憂いでいる。球筋に出てるぜ？」	"Something on your mind? It shows."
+「いいな！」	"Got it?"
+「こいつは抜けさせないぜっ」	"I won't let this one go."
+「おてのものよっ」	"That was simple."
+「そうは簡単にいくかいっ」	"Not so easy!"
+「いいじゃねーか」	"It's fine."
+「いいとこついてくるじゃねーか」	"This is not bad at all."
+「ぜんぜん楽勝だぜ」	"No sweat at all."
+「蚊がとまって見えるぜ」	"Like a mosquito's buzz."
+「このキャッチが俺たちの絆だ」	"This catch proves our bond!"
+「どうした、ちょっとキレがなくなってきたぜ？」	"What's wrong? Run out of steam already, huh?"
+「抜け毛が気になり始めたか？　球筋に出てるぜ？」	"Worried about hair loss? It shows in your swing."
+「今更２０００年問題を気にしてるのかよ。球筋に出てるぜ？」	"Worried about the Y2K bug, now of all times? It shows."
+「そんなに腹が減ったか。球筋に出てるぜ？」	"Hungry? It shows in your batting."
+「そんなに喉が渇いたか。球筋に出てるぜ？」	"Thirsty? It shows in your batting."
+「謙吾！」	"Kengo."
+「ファースト、謙吾！」	"First base, Kengo!"
+「いくぜ、謙吾っ」	"Go, Kengo!"
+「よしっ、謙吾っ」	"All right, Kengo!"
+「余裕でアウトだぜ」	"An easy out."
+「ほらよっと」	"There!"
+「ワンナウツ！」	"One outs!"
+「ほっ！」	"Phew..."
+「そうはさせるかっ」	"Not so fast!"
+「こいつはもらったっ」	"I'm taking this."
+「ぜんぜん追いつけるぜっ」	"Way too easy."
+「もっとこいよ、もっとホットなのをぶつけてこいよ…」	"Come on, put some spirit into it..."
+「ははっ、なかなかいいぜ。その調子だ」	"Haha, not bad at all. Keep at it."
+「もう、ぜーんぜん余裕だ」	"That's just too easy."
+「ここに来て反抗期かい。球筋に出てるぜ？」	"A rebellious phase, here? It shows, Riki."
+「好きな子でもできたのかい。球筋に出てるぜ？」	"In love? It shows in your batting."
+「とんだじゃじゃ馬だな」	"You sure are a handful."
+「日々精進の心がけが大切だぜ！」	"Diligence takes daily practice."
+「いいぞ、打って打って打ちまくれ！」	"Good, one more, full strength!"
+「おっと、おまえのナイーブな部分をキャッチしちまったかな」	"Oops, did I catch that naivety of yours?"
+「その歳で生えてきたのかい。球筋に出てるぜ？」	"At that age already? It shows, Riki."
+「よっと！」	"Here ya go."
+「ほっと！」	"There!"
+「ちょっと心が荒れ模様かい。球筋に出てるぜ？」	"Mad about something? It shows, Riki."
+「おっと、とんだじゃじゃ馬だな」	"Oh, you sure are hard to handle."
+「確かにおまえの言う通りだ。おまえは正しい」	"It's exactly as you say. You stand correct."
+「なるほど。そうなるな。当然だわな」	"I see. That figures. Naturally."
+「ほわぁっ」	"Howa..."
+「ふえぇぇーんっ」	"Fuuee!"
+「ひゃぁっ！？」	"Hyaa!?"
+「なにかとんできたです！？」	"Something came flying at me!?"
+「怒りますよ」	"I'm mad now."
+「とぅっ」	"Toh!"
+「てぃっ！」	"Teei!"
+「打てるもんならっ」	"Hit it if you can..."
+「うにゃっ！」	"Unyaa!"
+「ふにゃっ！」	"Funyaa!"
+「んにゃっ！」	"Nnnyaa!"
+「このやろっ」	"Why you..."
+「これ終わったらみんなでもんぺちだっ」	"Mon Petit for all, once this is over."
+「もんぺち、残ってたかな…」	"Any Mon Petit left, I wonder."
+「ねこの行進、にゃんにゃん」	"Cats are marching, nyan nyan."
+「んにゃうーっ」	"Nnyau."
+「モンペチの新しい味が楽しみだ」	"I can't wait for new Mon Petit."
+「おまえら、どうしてそんな可愛いんだ？」	"How can you guys be so cute?"
+「猫はいいなー、にゃ～にゃ～」	"Cats are great, nyaa～nyaa～"
+「一度猫になりたいな」	"I wanna be a cat..."
+「理樹も一回猫になってみたらどうだ」	"Riki, why not turn into a cat too?"
+「今日の理樹ははりきってるな」	"Riki is so hyper today."
+「理樹、いいことでもあったのか？」	"Riki, did something good happen?"
+「今日の理樹は暗いな」	"Riki's gloomy today."
+「理樹、よくないことでもあったのか？」	"Riki, did something bad happen?"
+「どっかいけっ」	"Get away!"
+「しねっ」	"Die!"
+「ずず～…ほわ～」	"Zuzu～ Howa～..."
+「今日もいいお天気ですね～」	"There's good weather today～"
+「はるうらら～うらうら～♪」	"Haru urara～ uraura～♪"
+「特訓は大変だ～」	"Training's hard～"
+「はやすぎるよ～」	"Too fast～..."
+「あぁうぅぅ～」	"Aauuu～..."
+「わんちゃんはほえるがこまりは逃げる…」	"When a doggie barks, Komari runs away..."
+「理樹君がんばって～」	"Good luck, Riki-kun～"
+「わっせっわっせっ」	"Heave, ho. Heave, ho."
+「がんばってるよー」	"I'm trying my best～"
+「ちょうちょがいるよー」	"Oh, a butterfly～"
+「ねこさんにゃーにゃー」	"Neko-san, nyan nyan."
+「たのしいよー」	"This is fuun."
+「みんながんばってー」	"Good luck, everyone."
+「りんちゃーん、ふぁいとですよー」	"Rin-chan, fight-o!"
+「ダイエットしたほうがいいのかなぁ…」	"I wonder if I should go on a diet..."
+「風が語りかけます…うまい、うますぎる…」	"The wind speaks to me... Too tasty..."
+「あくびが出る」	"Getting bored."
+「ほらほら頑張れ」	"Keep at it."
+「ちゃんと良く見て当てろ」	"Watch it closer."
+「…猫はどうにかならんのか」	"...Can't you move the cats?"
+「こっちくるな」	"Stay away."
+「猫の肉球をふにふにしてみたいが…ぐむぅ…」	"I want to poke a cat's paw, but... Gumuu..."
+「がんばるのですっ」	"I'll do my best!!"
+「ふう…まだまだですー」	"Phew... Still no good～"
+「熱いお茶が飲みたいですー」	"I want to drink hot tea～"
+「がっつでがっつんがっつんですっ」	"Gattsun gattsun gattsun!"
+「バッチこいこい～」	"Come on, come on～"
+「こっちにも打ってこーい！」	"Hit one ball here too!"
+「やる気まんマンですヨ！」	"I'm all fired up!"
+「実はあんまり動いてないですヨ！」	"Honestly, I barely move!"
+「理樹君ふぁいとぉーっ」	"Riki-kun, fight!"
+「鈴ちゃんふぁいとぉーっ」	"Rin-chan, fight!"
+「本日は絶好のはるちん日和ですナ。意味わかんないけど！」	"A truly perfect Haruchin weather today. Whatever it is!"
+「明日は全国的に晴れ。ところによりはるちんです」	"Sunny tomorrow, with a hint of Haruchin."
+「かうんとだうんてぃーびーをご覧の皆様。はるちんです」	"This was Haruchin. Thanks for watching Countdown TV."
+「こんばんは。１９時５５分、夜のはるちんです」	"Good evening. It's 19:55, Haruchin time."
+「みなさん、頑張ってください」	"Everyone, do your best, okay?"
+「目指せ、武道館」	"Aim for Budokan."
+「目指せ、東京ドーム」	"Aim for the Dome."
+「ファイトです」	"Fight."
+「怪我をしたらいつでもおっしゃってください」	"Please tell me right away if you get hurt."
+「唐突にジャパーンとか言ったら受けるでしょうか」	"If I suddenly say Japan, would people laugh?"
+「唐突にバリバリだっゼとか言ったら受けるでしょうか」	"If I suddenly said I'm a biker, would people laugh?"
+「誰にも気づかれていないわ…」	"I seem to have gone unseen..."
+「完璧に隠れてるわ…」	"No one sees me..."
+「ははっ、遊んでなさい…」	"Haha, just keep going..."
+「平和ね…」	"So peaceful～"
+「のんきなものね…」	"How carefree..."
+「楽しいのかしら…」	"Is that fun..."
+「別にうらやましくなんてないわよ…」	"It's not like I'm envious..."
+「理樹くん、意外と男らしいのね…」	"Riki-kun, you're so manly..."
+「がんばれ、理樹くん」	"Good luck, Riki-kun."
+「陰から応援してるわよ、理樹くん」	"Rooting for you, Riki-kun."
+「ナイススイングだわ」	"Nice swing."
+「あの子とどういう関係！？」	"Who is she to you!?"
+「あの子、理樹くんを狙ってないかしら…」	"I think she has her eye on Riki-kun..."
+「あの子、ちょっと可愛いわね…」	"Just because she's pretty..."
+「間抜けな理樹くん…」	"Such a blockhead..."
+「しまっていこー」	"Let's start it!"
+「どこにとぶかわかんないからね」	"It could come from anywhere."
+「いい感じだよね？」	"Wasn't too bad, huh?"
+「悪くないよね」	"Not bad!"
+「ちょっとは慣れてきたかな」	"I'm getting the hang of it."
+「まだまだかな…」	"Not there yet..."
+「力ないな、僕は…」	"I've no energy..."
+「そこそこ器用だとは思うんだけど…」	"I think I'm only so skilled yet..."
+「鈴は慣れてきたね」	"Got the hang of it?"
+「鈴、いい調子だよ」	"Looking good, Rin."
+「猫をよけて打つのが難しい…」	"Hard to bat around the cats."
+「猫だらけだなぁ…」	"So many cats..."
+「当たってもしらないよ？」	"Don't blame me, okay?"
+「スポーツやっときゃよかったなあ」	"I wish I'd played sports..."
+「いきなり上手くならないかなあ」	"Could I suddenly get good..."
+「はい、筋肉が通りまーす、逞しい筋肉が通りまーす」	"Muscles passing by! Bulky muscles passing by!"
+「筋肉が通りまーす。かなりの筋肉が通りまーす」	"Muscles passing! Quite some muscles passing!"
+「筋肉が通りまーす。ご協力ありがとうございまーす」	"Muscles passing by! Thanks for cooperating!"
+「筋肉が通りまーす。相当な筋肉が通りまーす」	"Muscles passing! Enormous muscles passing!"
+「毎度おなじみの～筋肉交換でございま～す」	"Thanks for using the Muscle Exchange."
+「ジッ…こちら筋肉、ただちに現場に向かいます」	"This is Muscles, heading out to the site now."
+「ジッ…こちらかなりの筋肉、ただちに現場に向かいます」	"This is Quite Some Muscles, heading to the site now."
+「ジッ…こちら相当な筋肉、ただちに現場に向かいます」	"This is Enormous Muscles, heading to the site now."
+「筋肉が通過しまーす、白線の内側までお下がりくださ～い」	"Muscle is taking off, please mind the gap."
+「ふっ、ふっ…筋肉、筋肉っ」	"Hu, hu... Muscles, muscles."
+「ふっ…ふっ…筋肉がうなる！　うなりを上げる！」	"Hu... hu... my muscles! They're screaming out!"
+「おおっ、すげぇうなりだ！」	"Ohh, this is one huge scream!"
+「ふっ、ふっ…」	"*Fuu*... *fuu*..."
+「やべぇっ、あまりのうなりにオレ自身がついていけねぇっ」	"Oh my god, this screaming is too much for me to take!"
+「うおおっ、筋肉が暴走だ！　暴徒と化した！」	"Uoooo, my muscles are wild! They're rioting!"
+「こいつは…筋肉革命だあぁぁぁーーーーっ！！」	"This is... A muscle REVOLUUUTIOOOON!!"
+「はいはーい、暑苦しい筋肉が通りまーす。道をあけてくださーい」	"Sultry muscles are passing by. Please make way."
+「どいてくださーい、暑苦しい筋肉が通りまーす」	"Make way, sultry muscles are passing by."
+「ご協力ありがとうございまーす」	"Thank you for your cooperation!"
+「その前の筋肉、とまりなさーい。暑苦しいのでとまりなさーい」	"Wait up, you muscles. You're too sultry, you need to stop."
+「見えた！」	"Gotcha!"
+「繰り返される諸行は無常…」	"Nothing is eternal..."
+「まだまだひよっこだな」	"You're still green."
+「大切なのはチームプレイだ」	"Team play matters most."
+「もっと強く、絆を深めるんだ！」	"We must deepen our bonds!"
+「そーだ。いいぞー。もっと絆を深めていくんだ」	"Great. Keep at it. We must deepen our bonds."
+「どろどろになってよ、それでも得難い何かがあるのさ」	"Don't fear ruining your clothes, that has value too."
+「ぼろぼろになってよ、それでも得難い何かがあるのさ」	"Don't fear wearing yourself out, that has value too."
+「よーし、いいチームになってきたな」	"Alright, we have an awesome team."
+「俺たちリトルバスターズ！」	"We are the Little Busters!"
+「いけるっ、こいつはいけるぞっ」	"They can do it, I just know it."
+「チームプレイを忘れるな！」	"Don't forget team play!"
+システムデータが破損しているため、ロードできません。\n$A1再試行しますか？	The system data is damaged and can't be loaded.\n$A1Try again?
+削除しますか？	Delete this save?
+削除できません。	Can't delete this.
+セーブデータが破損しているため、ロードできません。	This save data is damaged and can't be loaded.
+%04d年%2d月%2d日	%04d-%02d-%02d
+「狙ってるわけじゃないんだぞっ」	"I'm not aiming for it!"
+$S020「はるちん超ウルトラスーパーダイナミックミラクルハイパーアルティメットグローバルエクセレントデリシャスボンバード迫力スローイングッ！！」	$S020"Haruchin Ultra Super Dynamic Miracle Hyper Ultimate Delicious Bombard Throw!!"
+「ショット！」	"Shot!"
+「さあ来なさいっ！」	"Come on, then!"
+「あなたの元気～は私の元気～さ、ふぁいっ♪」	"Your spirit～ is my spirit～ Fight♪"
+「は・か・たのしおっ♪」	"Ha-ka-ta salt♪"

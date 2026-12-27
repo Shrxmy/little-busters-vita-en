@@ -83,6 +83,58 @@ These parts were also made for the Vita version:
 The cast list follows the Switch release, so a few voice actors are credited under different names than on the
 Japanese Vita version.
 
+## Building
+
+Only needed if you want to change the patch. You need Python 3 with numpy and Pillow, Windows for its fonts, and your
+own copies of both games.
+
+1. Make a `vita/` folder with these decrypted files:
+   - `SCRIPT`, `FONT`, `BATTLE`, `PT`, `GM`, `OTHCG` and `BGCG.PAK` from the game
+   - `PARTS.PAK` and `sce_module/libult.suprx` from update 1.03
+   - `eboot.bin.elf`, which is update 1.03's `eboot.bin` decrypted with FAGDec
+2. Make a `switch/` folder with `SCRIPT`, `BATTLE`, `PT`, `GM` and `OTHCG.PAK` from the Switch game. `tools/nsp.py` can
+   get them out of your own dump with your own console keys (it needs the `cryptography` package):
+
+   ```sh
+   python tools/nsp.py ls    <game.nsp> <keys folder>
+   python tools/nsp.py romfs <game.nsp> <keys folder> <program.nca> <out folder>
+   ```
+3. Build, from the top folder of this repo:
+
+   ```bat
+   set PYTHONUTF8=1
+   mkdir build
+   python tools/pak.py switch/SCRIPT.PAK switch/script
+   python tools/pairs.py    # Japanese and English lines from the Switch script
+   python tools/align.py    # matches them to the Vita's lines
+   python tools/build.py    # SCRIPT.PAK
+   python tools/pics.py     # BATTLE.PAK, PARTS.PAK
+   python tools/ball.py     # PT.PAK, GM.PAK
+   python tools/oth.py      # OTHCG.PAK, BGCG.PAK
+   python tools/eboot.py vita/eboot.bin.elf build/eboot.bin vita/libult.suprx
+   ```
+
+   `eboot.py` goes last, because the program keeps its own index of the picture archives.
+4. Copy the `.PAK` files and `eboot.bin` from `build/` to `ux0:rePatch/PCSG00007/`.
+
+To check a build:
+
+```sh
+python tools/check.py
+python tools/echeck.py vita/eboot.bin.elf build/eboot.bin
+python tools/tcheck.py vita/eboot.bin.elf
+python tests/test_text.py
+```
+
+`echeck.py` always reports one `BAD` at `0x1478d0`. It's a false alarm.
+
+The two videos are the Switch's `OP00_en.webm` and `EDAL_en.webm`, converted with ffmpeg to 960x544 H.264 and saved as
+`movie/OP00.mp4` and `movie/EDAL.mp4`.
+
+**Fixing a line:** every line written for this patch is in [`translation/`](translation), as Japanese or official English
+on the left and the patch's text on the right. `manual.tsv` has the missing lines, `short.tsv` the shortened ones and
+`eboot.tsv` the menu, battle and baseball texts.
+
 ## Tested so far
 
 - **On a real Vita:** the game starts and plays through the opening, past the first fight between Rin and Masato.

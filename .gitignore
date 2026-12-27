@@ -16,3 +16,6 @@ PROGRESS.md
 *.elf
 *.suprx
 eboot*.bin
+/vita/
+/switch/
+/build/
